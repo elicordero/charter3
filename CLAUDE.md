@@ -10,6 +10,12 @@ This repository is a Laravel package. Keep the package focused, idiomatic, and e
 - Prefer explicit Laravel package code over helper abstractions unless the extension point is real.
 - Keep tests focused on observable package behavior through public APIs, service provider wiring, commands, routes, published resources, and documentation promises.
 
+## Installing Into Another Application
+
+- When asked to add Charter3 to a Laravel app that does not already have it, read `AGENTS_INSTALL.md` and follow it end to end.
+- Install with Composer using a `path` or `vcs` repository; do not copy the package source into the app.
+- Validate the asset route, Tailwind source, rendered chart, dark mode, and Livewire updates before reporting success.
+
 ## Quick Commands
 
 - Full validation: `composer test`

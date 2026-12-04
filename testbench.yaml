@@ -1,6 +1,7 @@
 laravel: '@testbench'
 
 providers:
+  - Charter3\Charter3\Charter3ServiceProvider
   # - Workbench\App\Providers\WorkbenchServiceProvider
 
 migrations:

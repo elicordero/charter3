@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
-// use Illuminate\Support\Facades\Route;
+use Charter3\Charter3\Http\Controllers\AssetController;
+use Illuminate\Support\Facades\Route;
 
-// Route::get('charter3', fn () => 'Charter3 placeholder route.')->name('charter3.placeholder');
+Route::get('charter3/charter3.js', AssetController::class)->name('charter3.assets.script');

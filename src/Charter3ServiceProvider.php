@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Charter3\Charter3;
 
-use Charter3\Charter3\Console\Commands\Charter3Command;
+use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\ServiceProvider;
 
 class Charter3ServiceProvider extends ServiceProvider
@@ -28,7 +28,7 @@ class Charter3ServiceProvider extends ServiceProvider
 
         $this->loadViewsFrom(__DIR__.'/../resources/views', 'charter3');
 
-        $this->loadTranslationsFrom(__DIR__.'/../lang', 'charter3');
+        Blade::componentNamespace('Charter3\\Charter3\\View\\Components', 'charter3');
 
         if (! $this->app->runningInConsole()) {
             return;
@@ -41,21 +41,5 @@ class Charter3ServiceProvider extends ServiceProvider
         $this->publishes([
             __DIR__.'/../resources/views' => resource_path('views/vendor/charter3'),
         ], ['charter3', 'charter3-views']);
-
-        $this->publishes([
-            __DIR__.'/../lang' => $this->app->langPath('vendor/charter3'),
-        ], ['charter3', 'charter3-lang']);
-
-        $this->publishes([
-            __DIR__.'/../public' => public_path('vendor/charter3'),
-        ], ['charter3', 'charter3-assets']);
-
-        $this->publishesMigrations([
-            __DIR__.'/../database/migrations' => database_path('migrations'),
-        ], ['charter3', 'charter3-migrations']);
-
-        $this->commands([
-            Charter3Command::class,
-        ]);
     }
 }

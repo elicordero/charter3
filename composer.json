@@ -1,11 +1,15 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
     "name": "eli-cordero/charter3",
-    "description": "",
+    "description": "Chart.js charts for Laravel with Livewire 4 support and Flux UI styling.",
     "keywords": [
         "laravel",
         "eli-cordero",
-        "charter3"
+        "charter3",
+        "chartjs",
+        "charts",
+        "livewire",
+        "flux"
     ],
     "homepage": "https://github.com/eli-cordero/charter3",
     "license": "MIT",
@@ -18,7 +22,13 @@
     ],
     "require": {
         "php": "^8.3",
-        "illuminate/support": "^12.0||^13.0"
+        "illuminate/routing": "^12.0||^13.0",
+        "illuminate/support": "^12.0||^13.0",
+        "illuminate/view": "^12.0||^13.0"
+    },
+    "suggest": {
+        "livewire/flux": "Optional. The package's default styling follows Flux UI patterns.",
+        "livewire/livewire": "Required for reactive charts inside Livewire 4 components."
     },
     "require-dev": {
         "larastan/larastan": "^3.9",
