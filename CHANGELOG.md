@@ -1,6 +1,6 @@
 # Release Notes
 
-## [Unreleased](https://github.com/eli-cordero/charter3/compare/v0.1.0...1.x)
+## [Unreleased](https://github.com/eli-cordero/charter3/compare/graficos area, bar, doughnut,  pie,  line...HEAD)
 
 ### Added
 
@@ -11,6 +11,10 @@
 - Configurable Chart.js URL, SRI integrity hash, default height, and palette.
 - Versioned package JavaScript route and `x-charter3::scripts` component.
 - AI agent installation playbook for Composer path, VCS, Tailwind, Livewire, and verification flows.
+
+## [graficos area, bar, doughnut,  pie,  line](https://github.com/eli-cordero/charter3/compare/v0.1.0...graficos area, bar, doughnut,  pie,  line) - 2026-12-04
+
+Posibilidad de crear graficos area, bar, doughnut,  pie,  line
 
 ## [v0.1.0](https://github.com/eli-cordero/charter3/compare/...v0.1.0) - 202x-xx-xx
 
