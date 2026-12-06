@@ -1,5 +1,9 @@
 # Release Notes
 
+## Correcion de errores - 2026-12-06
+
+Correcion de errores al actualizar elementos de la interfaz con acciones de componentes FLUX
+
 ## [Unreleased](https://github.com/eli-cordero/charter3/compare/graficos area, bar, doughnut,  pie,  line...HEAD)
 
 ### Added
