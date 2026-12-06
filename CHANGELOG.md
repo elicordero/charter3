@@ -12,6 +12,10 @@
 - Versioned package JavaScript route and `x-charter3::scripts` component.
 - AI agent installation playbook for Composer path, VCS, Tailwind, Livewire, and verification flows.
 
+### Fixed
+
+- Charts stay correctly sized after Livewire morphs that drop Chart.js's canvas attributes (previously blank until hover, then stretched).
+
 ## [graficos area, bar, doughnut,  pie,  line](https://github.com/eli-cordero/charter3/compare/v0.1.0...graficos area, bar, doughnut,  pie,  line) - 2026-12-04
 
 Posibilidad de crear graficos area, bar, doughnut,  pie,  line

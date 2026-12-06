@@ -378,7 +378,19 @@
         const signature = `${raw}|${theme.dark}`;
         const existing = instances.get(wrapper);
 
-        if (existing && existing.canvas === canvas && existing.type === type && existing.theme === theme.dark) {
+        // Livewire morphs remove attributes missing from the server markup, including the
+        // canvas size Chart.js writes. resize() + draw() restores the bitmap and transform.
+        const reusable = existing
+            && existing.canvas === canvas
+            && existing.type === type
+            && existing.theme === theme.dark;
+
+        if (reusable && (!canvas.hasAttribute('width') || !canvas.hasAttribute('height'))) {
+            existing.chart.resize();
+            existing.chart.draw();
+        }
+
+        if (reusable && canvas.hasAttribute('width') && canvas.hasAttribute('height')) {
             if (existing.signature === signature) {
                 return;
             }
@@ -466,7 +478,7 @@
 
         domObserver.observe(document.documentElement, {
             attributes: true,
-            attributeFilter: ['data-charter3-config'],
+            attributeFilter: ['data-charter3-config', 'width', 'height'],
             childList: true,
             characterData: true,
             subtree: true,
